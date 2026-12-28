@@ -25,6 +25,7 @@ PC programa Rust kalba, be WebView: lengva, greita ir native.
 - 🎧 **Spotify + YouTube Music** — Spotify + YouTube Music vienoje programoje.
 - 🦀 **Rust** — native, no WebView
 - 🌙 **Dark UI** — `#5B00FF` · `#FF00C8`
+- 🪟 **Windows 10/11 kol kas**
 - 🎨 Patvirtinta tamsi UI: juoda, violetinė ir rožinė, stiklas, apvalūs kampai.
 
 > 🚀 **Netrukus** — by DoVale

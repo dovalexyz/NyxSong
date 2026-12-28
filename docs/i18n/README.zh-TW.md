@@ -25,6 +25,7 @@ Rust PC 應用程式，無 WebView：輕快、快速、原生。
 - 🎧 **Spotify + YouTube Music** — Spotify + YouTube Music 合二為一。
 - 🦀 **Rust** — native, no WebView
 - 🌙 **Dark UI** — `#5B00FF` · `#FF00C8`
+- 🪟 **Windows 10/11（目前）**
 - 🎨 已核准的深色 UI：黑色、紫色和粉色，玻璃質感，圓角。
 
 > 🚀 **即將推出** — by DoVale

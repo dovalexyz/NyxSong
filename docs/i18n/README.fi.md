@@ -25,6 +25,7 @@ PC-sovellus Rustilla, ei WebView'ta: kevyt, nopea ja natiivi.
 - 🎧 **Spotify + YouTube Music** — Spotify + YouTube Music yhdessä sovelluksessa.
 - 🦀 **Rust** — native, no WebView
 - 🌙 **Dark UI** — `#5B00FF` · `#FF00C8`
+- 🪟 **Windows 10/11 toistaiseksi**
 - 🎨 Hyväksytty tumma UI: musta, violetti ja pinkki, lasi, pyöristetyt kulmat.
 
 > 🚀 **Tulossa pian** — by DoVale

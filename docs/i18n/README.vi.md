@@ -25,6 +25,7 @@
 - 🎧 **Spotify + YouTube Music** — Spotify + YouTube Music trong một ứng dụng.
 - 🦀 **Rust** — native, no WebView
 - 🌙 **Dark UI** — `#5B00FF` · `#FF00C8`
+- 🪟 **Windows 10/11 hiện tại**
 - 🎨 UI tối đã duyệt: đen, tím và hồng, kính, góc bo tròn.
 
 > 🚀 **Sắp ra mắt** — by DoVale

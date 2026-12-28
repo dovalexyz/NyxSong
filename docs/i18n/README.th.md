@@ -25,6 +25,7 @@
 - 🎧 **Spotify + YouTube Music** — Spotify + YouTube Music ในแอปเดียว
 - 🦀 **Rust** — native, no WebView
 - 🌙 **Dark UI** — `#5B00FF` · `#FF00C8`
+- 🪟 **Windows 10/11 ในตอนนี้**
 - 🎨 UI มืดที่อนุมัติ: ดำ ม่วง ชมพู แก้ว มุมมน
 
 > 🚀 **เร็ว ๆ นี้** — by DoVale

@@ -25,6 +25,7 @@ PC-alkalmazás Rustban, WebView nélkül: könnyű, gyors és natív.
 - 🎧 **Spotify + YouTube Music** — Spotify + YouTube Music egy alkalmazásban.
 - 🦀 **Rust** — native, no WebView
 - 🌙 **Dark UI** — `#5B00FF` · `#FF00C8`
+- 🪟 **Windows 10/11 egyelőre**
 - 🎨 Jóváhagyott sötét UI: fekete, lila és rózsaszín, üveg, lekerekített sarkok.
 
 > 🚀 **Hamarosan** — by DoVale

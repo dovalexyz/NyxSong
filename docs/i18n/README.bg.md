@@ -25,6 +25,7 @@ PC приложение на Rust, без WebView: леко, бързо и на�
 - 🎧 **Spotify + YouTube Music** — Spotify + YouTube Music в едно приложение.
 - 🦀 **Rust** — native, no WebView
 - 🌙 **Dark UI** — `#5B00FF` · `#FF00C8`
+- 🪟 **Windows 10/11 засега**
 - 🎨 Одобрен тъмен интерфейс: черно, лилаво и розово, стъкло, заоблени ъгли.
 
 > 🚀 **Очаквайте скоро** — by DoVale
