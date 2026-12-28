@@ -1,6 +1,8 @@
 <div align="center">
 
-# 🌙 NyxSong
+<img src="../../assets/logo.png" alt="NyxSong" width="160">
+
+# NyxSong
 
 [Português (BR)](../../README.md) · [English (US)](../../README.en-US.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [English (UK)](README.en-GB.md) · [Español (Latam)](README.es-419.md) · [Español](README.es-ES.md) · [Suomi](README.fi.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Lietuvių](README.lt.md) · **Nederlands** · [Norsk](README.no.md) · [Polski](README.pl.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Svenska](README.sv-SE.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
 
