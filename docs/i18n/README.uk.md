@@ -6,7 +6,7 @@
 
 ![status](https://img.shields.io/badge/status-Незабаром-5B00FF?style=for-the-badge)
 ![rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=FF00C8)
-![windows](https://img.shields.io/badge/Windows-5B00FF?style=for-the-badge&logo=windows&logoColor=white)
+![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)
 ![spotify](https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white)
 ![youtube music](https://img.shields.io/badge/YouTube%20Music-FF00C8?style=for-the-badge&logo=youtubemusic&logoColor=white)
 
@@ -27,4 +27,4 @@ PC-застосунок на Rust, без WebView: легкий, швидкий 
 - 🌙 **Dark UI** — `#5B00FF` · `#FF00C8`
 - 🎨 Схвалений темний UI: чорний, фіолетовий і рожевий, скло, заокруглені кути.
 
-> 🚀 **Незабаром** — by [DoVale](https://github.com/dovalexyz) · [NyxCord](https://github.com/dovalexyz/NyxCord) · [Hub](https://dovalexyz.github.io/DoValeHub/)
+> 🚀 **Незабаром** — by DoVale

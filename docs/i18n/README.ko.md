@@ -6,7 +6,7 @@
 
 ![status](https://img.shields.io/badge/status-곧%20출시-5B00FF?style=for-the-badge)
 ![rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=FF00C8)
-![windows](https://img.shields.io/badge/Windows-5B00FF?style=for-the-badge&logo=windows&logoColor=white)
+![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)
 ![spotify](https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white)
 ![youtube music](https://img.shields.io/badge/YouTube%20Music-FF00C8?style=for-the-badge&logo=youtubemusic&logoColor=white)
 
@@ -27,4 +27,4 @@ Rust PC 앱, WebView 없음: 가볍고 빠르고 네이티브.
 - 🌙 **Dark UI** — `#5B00FF` · `#FF00C8`
 - 🎨 승인된 다크 UI: 블랙, 퍼플, 핑크, 글래스, 둥근 모서리.
 
-> 🚀 **곧 출시** — by [DoVale](https://github.com/dovalexyz) · [NyxCord](https://github.com/dovalexyz/NyxCord) · [Hub](https://dovalexyz.github.io/DoValeHub/)
+> 🚀 **곧 출시** — by DoVale
